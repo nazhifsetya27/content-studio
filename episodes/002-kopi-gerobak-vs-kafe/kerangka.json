@@ -1,0 +1,161 @@
+{
+  "judul": "Modal Rp12 Juta vs Rp185 Juta: Kenapa Kopi Gerobak Sering Lebih Cepat Balik Modal?",
+  "janji": "Membongkar hitungan nyata modal, titik impas, dan batas skala antara kopi gerobak Rp10 ribuan melawan kafe kecil ber-AC.",
+  "emosi": "Melek angka dan realistis — tidak lagi silau estetika kafe sebelum melihat arus kas.",
+  "durasi_target": "09:00",
+  "penonton": {
+    "siapa": "Karyawan atau calon pemilik usaha pemula yang sering kepikiran membuka kedai kopi sendiri dengan tabungan terbatas.",
+    "sudah_tahu": "Kafe butuh modal ratusan juta dan gerobak jauh lebih murah.",
+    "dibawa_pulang": "Perbedaan 14× modal awal tidak otomatis menghasilkan 14× laba bulanan; model bisnis menentukan kecepatan balik modal.",
+    "aksi": "Mengecek angka BEP harian sebelum menandatangani kontrak sewa ruko."
+  },
+  "spine": {
+    "dulu": "Banyak orang bermimpi punya kafe estetik di pinggir jalan sebagai simbol usaha pertama.",
+    "setiap_hari": "Mereka menabung bertahun-tahun atau meminjam modal demi renovasi, mesin espresso, dan sewa ruko tahunan.",
+    "suatu_hari": "Di seberang kafe sepi itu, sebuah gerobak kopi bermodal Rp12,5 juta justru antre 85 gelas tiap pagi.",
+    "gara_gara": [
+      "Biaya tetap kafe hampir 6,5 kali lipat lebih berat sehingga harus menjual 50 gelas per hari hanya untuk tidak rugi.",
+      "Gerobak balik modal di bawah 3 bulan, tetapi langsung mentok kapasitas saat jam sibuk pagi.",
+      "Saat musim hujan tiba, daya tahan kedua model diuji dengan cara yang berlawanan."
+    ],
+    "sampai_akhirnya": "Terlihat jelas bahwa gerobak dan kafe bukan soal mana yang lebih keren, melainkan permainan risiko modal vs daya ungkit skala.",
+    "yang_berubah": "Penonton berhenti membandingkan harga jual per gelas dan mulai menghitung berapa lama uangnya kembali."
+  },
+  "hook_rekomendasi": "h1",
+  "hook_opsi": [
+    {
+      "id": "h1",
+      "pintu": "Kontras angka langsung",
+      "teks": "Satu gerobak modal Rp12,5 juta antre sejak jam tujuh pagi. Di seberangnya, kafe modal Rp185 juta baru menyalakan mesin espresso. Mana yang lebih dulu balik modal?",
+      "pertanyaan": "Benarkah gerobak kopi murah justru mengalahkan kafe mahal soal uang bersih?"
+    },
+    {
+      "id": "h2",
+      "pintu": "Pertanyaan provokatif",
+      "teks": "Kalau laba bersihnya sama-sama sekitar Rp5 juta sebulan, kenapa masih banyak orang nekat menaruh Rp185 juta di ruko?",
+      "pertanyaan": "Bagaimana mungkin modal beda 14 kali tapi untungnya mirip?"
+    },
+    {
+      "id": "h3",
+      "pintu": "Situasi akrab",
+      "teks": "Bayangkan pagi ini kamu pegang tabungan hasil kerja lima tahun. Di depanmu ada dua pilihan: beli gerobak kopi sekarang, atau tanda tangan sewa ruko satu tahun.",
+      "pertanyaan": "Keputusan mana yang bikin tabunganmu selamat di bulan keenam?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "bagian": "hook",
+      "judul": "Dua meja di jalan yang sama",
+      "mulai": "00:00",
+      "selesai": "00:40",
+      "isi": "Buka langsung dengan kontras visual pagi hari: gerobak Rp12,5 juta antre pekerja kantoran vs kafe Rp185 juta yang baru buka pintu.",
+      "detail": "Tunjukkan selisih modal 14,8× dalam 15 detik pertama tanpa intro panjang.",
+      "emosi": "Penasaran",
+      "tempo": "Cepat, ritmis",
+      "angka": ["Rp12,5 juta", "Rp185 juta", "07:30 WIB"]
+    },
+    {
+      "id": "b02",
+      "bagian": "empati",
+      "judul": "Kenapa mimpi kafe begitu menggoda",
+      "mulai": "00:40",
+      "selesai": "01:45",
+      "isi": "Validasi daya tarik kafe: ruangan nyaman, margin per gelas 70%, dan citra bisnis yang terasa 'serius'.",
+      "detail": "Gambarkan momen saat melihat gelas Rp28.000 dengan modal bahan cuma Rp8.400.",
+      "emosi": "Relate",
+      "tempo": "Sedang",
+      "angka": ["Rp28.000/gelas", "Margin 70%"]
+    },
+    {
+      "id": "b03",
+      "bagian": "isi",
+      "judul": "Beban tetap yang tidak pernah tidur",
+      "mulai": "01:45",
+      "selesai": "03:20",
+      "isi": "Bedah biaya tetap bulanan: sewa ruko, listrik AC, gaji 2 barista. Kafe harus menjual 50 gelas/hari sekadar untuk nol rupiah.",
+      "detail": "Bandingkan langsung dengan gerobak yang impas di gelas ke-27.",
+      "emosi": "Tersentak",
+      "tempo": "Tegas",
+      "angka": ["Rp29,5 jt/bln", "BEP 50 gelas", "BEP 27 gelas"]
+    },
+    {
+      "id": "b04",
+      "bagian": "isi",
+      "judul": "Twist: laba bersihnya hampir seri",
+      "mulai": "03:20",
+      "selesai": "05:00",
+      "isi": "Tampilkan simulasi hari kerja realistis: gerobak Rp4,5 jt/bln vs kafe Rp5,1 jt/bln — tapi payback 2,8 bulan melawan 35,9 bulan.",
+      "detail": "Kartu angka utama muncul di sini setelah penjelasan lisan selesai.",
+      "emosi": "Kaget",
+      "tempo": "Pelan di puncak angka",
+      "angka": ["2,8 bulan", "35,9 bulan", "Rp4,5 jt vs Rp5,1 jt"]
+    },
+    {
+      "id": "b05",
+      "bagian": "isi",
+      "judul": "Jebakan tersembunyi kopi gerobak",
+      "mulai": "05:00",
+      "selesai": "06:40",
+      "isi": "Balik sudut pandang: kalau gerobak seindah itu, kenapa semua kafe tidak gulung tikar? Bahas batas kapasitas 110 gelas dan risiko cuaca.",
+      "detail": "Simulasi hujan deras jam 8 pagi dan antrean yang batal beli.",
+      "emosi": "Seimbang, analitis",
+      "tempo": "Sedang",
+      "angka": ["Maks 110 gelas", "Turun 25% saat hujan"]
+    },
+    {
+      "id": "b06",
+      "bagian": "isi",
+      "judul": "Pelajaran dari skala & waktu kembali modal",
+      "mulai": "06:40",
+      "selesai": "08:05",
+      "isi": "Tunjukkan bagaimana gerobak jadi mesin validasi titik ramai sebelum berani mengambil kontrak ruko 2 tahun.",
+      "detail": "CTA subscribe halus tepat saat pola validasi selesai dijelaskan.",
+      "emosi": "Tercerahkan",
+      "tempo": "Stabil",
+      "angka": ["Validasi 90 hari"]
+    },
+    {
+      "id": "b07",
+      "bagian": "aksi",
+      "judul": "Pertanyaan penutup & diskusi",
+      "mulai": "08:05",
+      "selesai": "09:00",
+      "isi": "Lempar pilihan konkret ke penonton: dengan Rp15 juta di tangan hari ini, mulai kecil atau tunggu modal besar?",
+      "detail": "Tutup ringkas tanpa mengulang poin lama.",
+      "emosi": "Reflektif",
+      "tempo": "Tenang",
+      "angka": ["Rp15 juta"]
+    }
+  ],
+  "loops": [
+    {
+      "id": "L1",
+      "pertanyaan": "Dengan harga jual hampir 3× lebih murah, bagaimana gerobak bisa menghasilkan laba bulanan yang mirip?",
+      "dibuka": "b01",
+      "ditutup": "b04"
+    },
+    {
+      "id": "L2",
+      "pertanyaan": "Jika gerobak balik modal di bawah 3 bulan, di mana batas langit-langitnya?",
+      "dibuka": "b04",
+      "ditutup": "b05"
+    },
+    {
+      "id": "L3",
+      "pertanyaan": "Kapan sebenarnya masuk akal pindah dari gerobak ke ruko?",
+      "dibuka": "b05",
+      "ditutup": "b06"
+    }
+  ],
+  "cek": [
+    { "butir": "Janji judul dan thumbnail langsung dijawab di 30 detik pertama", "ok": true },
+    { "butir": "Semua angka simulasi sudah memasukkan upah kerja pemilik", "ok": true },
+    { "butir": "Maksimal 3 kartu angka besar di keseluruhan video", "ok": true },
+    { "butir": "Durasi beat berada di rentang 8–10 menit", "ok": true, "catatan": "Total 9:00 pas target" }
+  ],
+  "catatan_framework": [
+    "Gunakan satu contoh pagi hari yang konkret di Beat 01 agar penonton langsung membayangkan lokasinya.",
+    "Hindari menyimpulkan salah satu model 'pasti menang' — tekankan profil risiko dan tahap modal."
+  ]
+}

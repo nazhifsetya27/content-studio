@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Laundry Koin Dekat Kampus: Ramai 8 Bulan, Sepi 4 Bulan?",
+    "title_options": [
+      "Jangan Buka Laundry Koin di Kawasan Kampus Sebelum Cek Kalender Ini",
+      "Modal Rp225 Juta Laundry Koin: Hitungan Brosur vs 12 Bulan Penuh"
+    ]
+  },
+  "thumbnail": {
+    "pick": "mahasiswa-antre",
+    "angka_catatan": "Simulasi fiktif untuk demonstrasi menu Kemasan di Content Studio.",
+    "variants": {
+      "mahasiswa-antre": {
+        "overlay": {
+          "line1": "8 BULAN RAMAI",
+          "line2": "4 BULAN KOSONG?"
+        }
+      },
+      "koin-vs-kiloan": {
+        "overlay": {
+          "line1": "MODAL Rp225 JUTA",
+          "line2": "JEBAKAN LIBUR KAMPUS"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "content-studio",
+  "version": "1.0.0",
+  "description": "Meja review produksi video & konten YouTube (gaya Linear + Frame.io): riset, kerangka cerita, naskah, storyboard bersuara, klip AI, kemasan thumbnail, review video bertimestamp, paket upload, analitik channel, dan kalender. Native Node.js + SQLite tanpa dependency npm.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/server.test.mjs",
+    "build:demo": "node src/build-demo.mjs",
+    "check": "node --check src/server.mjs && node --check src/studio.mjs && node --check src/markdown.mjs && node --check src/remote-access.mjs && node --check src/build-demo.mjs && node --check src/client/review-notes.js && node --check src/client/studio-picker.js && node --check src/client/final-feedback.mjs && node --check src/client/final-feedback-utils.mjs && node --check src/client/flow-studio.js && node --check src/client/upload-studio.js && node --check src/client/kemasan-studio.js && node --check src/client/kerangka-studio.js && node --check src/client/script-notes.js && node --check src/client/studio-shell.js && node --check src/client/demo-backend.js"
+  },
+  "keywords": [
+    "content-studio",
+    "youtube-workflow",
+    "video-review",
+    "frame-io",
+    "sqlite",
+    "nodejs",
+    "zero-dependency"
+  ]
+}

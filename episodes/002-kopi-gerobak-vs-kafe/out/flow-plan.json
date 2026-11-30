@@ -1,0 +1,61 @@
+{
+  "rules": {
+    "videoShare": 0.67,
+    "frontShare": 0.75,
+    "hook": 2,
+    "aspect": "16:9",
+    "model": "Veo 3.1 Fast",
+    "outputs": 2,
+    "locked": true
+  },
+  "stats": {
+    "clips": 4,
+    "imageScenes": 6,
+    "front": 3,
+    "back": 1,
+    "stills": [3, 6]
+  },
+  "flowDir": "episodes/002-kopi-gerobak-vs-kafe/flow-download",
+  "clips": [
+    {
+      "nn": "01",
+      "half": "awal",
+      "tag": "hook wajib",
+      "promptHash": "a1b2c3d4e501",
+      "info": "Gerak lambat kamera menyusuri antrean pagi",
+      "text": "Jam tujuh tiga puluh pagi di dekat pintu keluar stasiun, satu gerobak kopi bermodal dua belas setengah juta sudah melayani gelas ketiga puluh.",
+      "prompt": "Slow dolly-in shot on a compact street coffee cart in morning Jakarta sunlight, steam rising gently from iced coffee cups being poured, commuters waiting calmly in line, warm editorial documentary lighting, subtle handheld motion, no text overlays.",
+      "imagePath": "episodes/002-kopi-gerobak-vs-kafe/out/review-suara/img/01.jpg"
+    },
+    {
+      "nn": "02",
+      "half": "awal",
+      "tag": "hook wajib",
+      "promptHash": "a1b2c3d4e502",
+      "info": "Transisi kontras ke ruang kafe yang tenang",
+      "text": "Tepat di seberang jalan, sebuah kafe kecil bermodal seratus delapan puluh lima juta baru saja menyalakan mesin espresso.",
+      "prompt": "Smooth slow pan across a minimalist small coffee shop interior, warm tungsten lamps, stainless espresso machine warming up with faint steam, empty wooden tables neatly arranged, calm cinematic atmosphere, no text.",
+      "imagePath": "episodes/002-kopi-gerobak-vs-kafe/out/review-suara/img/02.jpg"
+    },
+    {
+      "nn": "04",
+      "half": "awal",
+      "tag": "puncak twist",
+      "promptHash": "a1b2c3d4e504",
+      "info": "Detail mesin kasir dan tumpukan struk harian",
+      "text": "Laba bersih bulanannya ternyata nyaris seri, tapi waktu balik modalnya berbeda jauh.",
+      "prompt": "Close-up macro shot of coffee receipts printing slowly next to a matte black espresso cup, warm desk lamp casting soft shadows across a ledger notebook, subtle rack focus, documentary style.",
+      "imagePath": "episodes/002-kopi-gerobak-vs-kafe/out/review-suara/img/04.jpg"
+    },
+    {
+      "nn": "05",
+      "half": "akhir",
+      "tag": "boleh dilewati",
+      "promptHash": "a1b2c3d4e505",
+      "info": "Suasana hujan pagi di trotoar perkantoran",
+      "text": "Hujan deras jam delapan pagi bisa memangkas omzet dua puluh lima persen seketika.",
+      "prompt": "Raindrops falling steadily onto a dark asphalt street near a folded coffee cart canopy, soft bokeh of passing commuter headlights in the background, moody blue-hour editorial documentary tone.",
+      "imagePath": "episodes/002-kopi-gerobak-vs-kafe/out/review-suara/img/05.jpg"
+    }
+  ]
+}

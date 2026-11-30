@@ -1,0 +1,7 @@
+.DS_Store
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+data/studio-access.json
+dist-demo/
+node_modules/

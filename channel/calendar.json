@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "id": "ep001-riset-selesai",
+      "date": "2026-11-22",
+      "time": "19:30",
+      "type": "tugas",
+      "status": "selesai",
+      "episode": "001-mesin-cuci-koin-kampus",
+      "title": "Riset & simulasi biaya selesai",
+      "note": "Data harga mesin komersial, tarif listrik bisnis, dan pola okupansi semester dikumpulkan (data dummy)."
+    },
+    {
+      "id": "ep002-kerangka-acc",
+      "date": "2026-11-26",
+      "time": "21:00",
+      "type": "tugas",
+      "status": "selesai",
+      "episode": "002-kopi-gerobak-vs-kafe",
+      "title": "ACC kerangka & kunci hook h1",
+      "note": "Beat sheet 8 segmen disetujui dengan fokus perbandingan payback modal Rp12 juta vs Rp180 juta."
+    },
+    {
+      "id": "ep002-review-final",
+      "date": "2026-11-30",
+      "time": "20:00",
+      "type": "tugas",
+      "status": "selesai",
+      "episode": "002-kopi-gerobak-vs-kafe",
+      "title": "Render final & review catatan timestamp",
+      "note": "Video final 720p selesai dirender, subtitle .srt dicek, 3 opsi thumbnail siap dipilih di menu Kemasan."
+    },
+    {
+      "id": "ep002-tayang",
+      "date": "2026-12-03",
+      "time": "17:00",
+      "type": "tayang",
+      "status": "terjadwal",
+      "episode": "002-kopi-gerobak-vs-kafe",
+      "title": "Tayang Ep 02 — Kopi Gerobak vs Kafe Kecil",
+      "note": "Slot Kamis sore WIB. Pastikan komentar sematan & end screen terpasang dalam 5 menit pertama."
+    },
+    {
+      "id": "ep002-short-hook",
+      "date": "2026-12-04",
+      "time": "11:30",
+      "type": "short",
+      "status": "rencana",
+      "episode": "002-kopi-gerobak-vs-kafe",
+      "title": "Bridge Short — Potongan hook 0:00–0:28",
+      "note": "Arahkan Related Video ke episode panjang Ep 02."
+    },
+    {
+      "id": "ep002-eval-72j",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "type": "evaluasi",
+      "status": "rencana",
+      "episode": "002-kopi-gerobak-vs-kafe",
+      "title": "Evaluasi 72 jam Ep 02 (CTR & retensi 0:30)",
+      "note": "Cek gerbang CTR ≥3,5% dan retensi menit pertama ≥55%. Jika CTR <2%, uji thumbnail cadangan."
+    },
+    {
+      "id": "ep001-naskah-review",
+      "date": "2026-12-08",
+      "time": "20:00",
+      "type": "tugas",
+      "status": "berjalan",
+      "episode": "001-mesin-cuci-koin-kampus",
+      "title": "Review naskah draf Ep 01",
+      "note": "Cek ulang catatan paragraf dan siapkan voice-over putaran 1."
+    },
+    {
+      "id": "ep001-tayang",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "type": "tayang",
+      "status": "rencana",
+      "episode": "001-mesin-cuci-koin-kampus",
+      "title": "Tayang Ep 01 — Laundry Koin Kawasan Kampus",
+      "note": "Target tayang Sabtu pagi akhir pekan."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "judul": "Laundry Koin Dekat Kampus: Ramai Saat Kuliah, Sepi 4 Bulan Saat Libur?",
+  "janji": "Menghitung dampak musiman kalender akademik terhadap arus kas gerai laundry koin modal Rp225 juta.",
+  "emosi": "Waspada terhadap jebakan proyeksi bulan ramai.",
+  "durasi_target": "08:30",
+  "penonton": {
+    "siapa": "Calon investor usaha autopilot / semi-pasif yang melirik franchise laundry koin.",
+    "sudah_tahu": "Laundry koin terlihat minim pegawai dan antre di dekat kampus.",
+    "dibawa_pulang": "Bisnis musiman harus dihitung memakai rata-rata 12 bulan, bukan puncak bulan aktif.",
+    "aksi": "Mengecek kalender libur dan proporsi pekerja non-mahasiswa sebelum pilih lokasi."
+  },
+  "spine": {
+    "dulu": "Banyak brosur laundry koin menonjolkan hitungan omzet saat mesin penuh sepanjang minggu.",
+    "setiap_hari": "Calon pemilik datang survei saat masa kuliah aktif dan melihat antrean panjang keranjang baju.",
+    "suatu_hari": "Begitu ujian selesai, 4 bulan dalam setahun gerai mendadak lengang.",
+    "gara_gara": [
+      "Utilisasi jatuh dari 74% ke 28%, sedangkan sewa kios tetap berjalan 12 bulan penuh.",
+      "Cadangan kas tergerus justru di bulan-bulan yang tidak pernah muncul di brosur."
+    ],
+    "sampai_akhirnya": "Kunci bertahan ternyata bukan menambah mesin, melainkan mencampur demografi pekerja kos dan mahasiswa.",
+    "yang_berubah": "Penonton paham cara membaca proyeksi bisnis musiman dengan rata-rata tahunan."
+  },
+  "hook_rekomendasi": "h1",
+  "hook_opsi": [
+    {
+      "id": "h1",
+      "pintu": "Kontras musiman",
+      "teks": "Survei bulan Oktober: mesin cuci penuh sampai antre. Tapi coba datang lagi bulan Juli — empat bulan dalam setahun, separuh pelangganmu pulang kampung.",
+      "pertanyaan": "Seberapa besar dampak libur kampus ke hitungan balik modal laundry koin?"
+    },
+    {
+      "id": "h2",
+      "pintu": "Angka brosur vs realita",
+      "teks": "Di brosur tertulis balik modal 18 bulan. Di lapangan, kalender libur kuliah bisa menggesernya hampir satu tahun lebih lama.",
+      "pertanyaan": "Pos mana yang biasanya hilang dari hitungan brosur?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "bagian": "hook",
+      "judul": "Dua wajah gerai yang sama",
+      "mulai": "00:00",
+      "selesai": "00:45",
+      "isi": "Bandingkan suasana minggu ujian vs minggu libur semester di jalan kos yang sama.",
+      "emosi": "Penasaran",
+      "tempo": "Cepat",
+      "angka": ["Rp225 juta", "4 bulan sepi"]
+    },
+    {
+      "id": "b02",
+      "bagian": "empati",
+      "judul": "Daya tarik usaha tanpa banyak pegawai",
+      "mulai": "00:45",
+      "selesai": "02:30",
+      "isi": "Jelaskan kenapa laundry koin diminati karyawan: proses cepat, pembayaran QRIS, operasional ringkas.",
+      "emosi": "Relate",
+      "tempo": "Sedang",
+      "angka": ["5 stack mesin"]
+    },
+    {
+      "id": "b03",
+      "bagian": "isi",
+      "judul": "Hitung ulang 12 bulan penuh",
+      "mulai": "02:30",
+      "selesai": "06:30",
+      "isi": "Bandingkan arus kas 8 bulan kuliah (+Rp9,7 jt/bln) dengan 4 bulan libur (-Rp1,04 jt/bln).",
+      "emosi": "Kaget",
+      "tempo": "Tegas",
+      "angka": ["+Rp9,7 jt", "-Rp1,04 jt", "74% vs 28%"]
+    },
+    {
+      "id": "b04",
+      "bagian": "aksi",
+      "judul": "Checklist survei lokasi 2 musim",
+      "mulai": "06:30",
+      "selesai": "08:30",
+      "isi": "Cara mengecek rasio penghuni pekerja kos vs mahasiswa sebelum sewa ruko.",
+      "emosi": "Praktis",
+      "tempo": "Tenang"
+    }
+  ],
+  "loops": [
+    {
+      "id": "L1",
+      "pertanyaan": "Berapa besar selisih arus kas jika 4 bulan libur dimasukkan ke hitungan?",
+      "dibuka": "b01",
+      "ditutup": "b03"
+    }
+  ],
+  "cek": [
+    { "butir": "Asumsi jumlah bulan libur tercantum jelas", "ok": true },
+    { "butir": "Menunggu verifikasi ulang tarif gas komersial", "ok": false, "catatan": "Lengkapi sebelum ACC" }
+  ]
+}

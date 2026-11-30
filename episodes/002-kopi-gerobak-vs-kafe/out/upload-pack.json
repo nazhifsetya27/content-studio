@@ -1,0 +1,47 @@
+{
+  "title": "Modal Rp12 Juta vs Rp185 Juta: Kopi Gerobak Lebih Cuan?",
+  "description": "Banyak orang bermimpi membuka kafe estetik ber-AC. Tapi begitu angkanya dibedah — modal awal, biaya tetap bulanan, titik impas harian, sampai waktu balik modal — hasilnya sering di luar dugaan.\n\nCatatan: seluruh angka pada episode demo ini adalah simulasi fiktif untuk demonstrasi Content Studio.\n\n00:00 Pembuka — Dua Meja di Jalan yang Sama\n00:06 Beban Tetap & Titik Impas Harian\n00:12 Twist Angka — 2,8 Bulan vs 35,9 Bulan\n00:18 Batas Skala & Cara Memilih Modal",
+  "descriptionNoLinks": "Banyak orang bermimpi membuka kafe estetik ber-AC. Tapi begitu angkanya dibedah — modal awal, biaya tetap bulanan, titik impas harian, sampai waktu balik modal — hasilnya sering di luar dugaan.\n\n00:00 Pembuka — Dua Meja di Jalan yang Sama\n00:06 Beban Tetap & Titik Impas Harian\n00:12 Twist Angka — 2,8 Bulan vs 35,9 Bulan\n00:18 Batas Skala & Cara Memilih Modal",
+  "chapters": [
+    { "t": "00:00", "title": "Pembuka — Dua Meja di Jalan yang Sama" },
+    { "t": "00:06", "title": "Beban Tetap & Titik Impas Harian" },
+    { "t": "00:12", "title": "Twist Angka — 2,8 Bulan vs 35,9 Bulan" },
+    { "t": "00:18", "title": "Batas Skala & Cara Memilih Modal" }
+  ],
+  "video": {
+    "path": "episodes/002-kopi-gerobak-vs-kafe/out/final.mp4",
+    "bytes": 332111,
+    "duration": "00:24 (klip demo)"
+  },
+  "subtitles": {
+    "path": "episodes/002-kopi-gerobak-vs-kafe/out/subtitles.srt",
+    "cues": 6
+  },
+  "thumbnails": [
+    { "key": "gerobak-vs-kafe", "label": "Gerobak vs Kafe (Pilihan)", "file": "thumbnail-opsi/gerobak-vs-kafe.jpg" },
+    { "key": "angka-modal", "label": "2,8 Bulan vs 3 Tahun", "file": "thumbnail-opsi/angka-modal.jpg" },
+    { "key": "antrean-pagi", "label": "Ramai, Tapi Untung?", "file": "thumbnail-opsi/antrean-pagi.jpg" }
+  ],
+  "tags": [
+    "kopi gerobak",
+    "usaha kafe kecil",
+    "hitung modal usaha",
+    "bisnis kopi indonesia",
+    "titik impas usaha",
+    "simulasi bisnis"
+  ],
+  "tagsText": "kopi gerobak, usaha kafe kecil, hitung modal usaha, bisnis kopi indonesia, titik impas usaha, simulasi bisnis",
+  "tagsChars": 115,
+  "settings": [
+    { "name": "Audience", "value": "No, it's not made for kids" },
+    { "name": "Altered content", "value": "No (demo motion graphic)" },
+    { "name": "Language", "value": "Indonesian" },
+    { "name": "Category", "value": "Education" }
+  ],
+  "extras": {
+    "endScreen": "1 Video (Best for viewer) + 1 Subscribe button di 5 detik terakhir",
+    "cards": ["00:12 — Tautan ke playlist Bedah Angka Usaha"],
+    "pinnedComment": "Menurutmu kalau punya modal Rp15 juta hari ini, lebih masuk akal mulai dari skala gerobak keliling dulu atau nabung sampai bisa sewa ruko? Tulis alasanmu di bawah 👇",
+    "checks": "Cek Copyright & kesesuaian iklan selesai tanpa masalah (demo)."
+  }
+}

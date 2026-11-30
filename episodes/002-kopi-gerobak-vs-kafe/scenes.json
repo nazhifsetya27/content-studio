@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "title": "Modal Rp12 Juta vs Rp185 Juta: Kopi Gerobak Lebih Cuan?",
+    "title_options": [
+      "Bedah Angka: Kenapa Kopi Gerobak Lebih Cepat Balik Modal dari Kafe?",
+      "Sama-Sama Untung Rp5 Juta, Kenapa Modal Kafe 14× Lebih Besar?",
+      "Jangan Sewa Ruko Dulu Sebelum Lihat Hitungan Kopi Gerobak Ini"
+    ]
+  },
+  "thumbnail": {
+    "pick": "gerobak-vs-kafe",
+    "angka_catatan": "Angka Rp12,5 jt dan Rp185 jt merujuk pada simulasi modal awal di research.md (bukan data usaha tertentu).",
+    "variants": {
+      "gerobak-vs-kafe": {
+        "overlay": {
+          "line1": "Rp12,5 JT vs Rp185 JT",
+          "line2": "MANA CEPAT BALIK MODAL?"
+        }
+      },
+      "angka-modal": {
+        "overlay": {
+          "line1": "2,8 BULAN vs 3 TAHUN",
+          "line2": "HITUNGAN KOPI GEROBAK"
+        }
+      },
+      "antrean-pagi": {
+        "overlay": {
+          "line1": "RAMAI, TAPI UNTUNG?",
+          "line2": "BEDAH KAS KOPI Rp10 RB"
+        }
+      }
+    }
+  }
+}
